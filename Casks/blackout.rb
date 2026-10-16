@@ -1,6 +1,6 @@
 cask "blackout" do
-  version "1.1.1"
-  sha256 "6bae74253048a7cd642042f9648b2687f7799cfed3deb1b2c5524bcde8d24a77"
+  version "1.2.0"
+  sha256 "c26f997312f003f3ea53e1776d5dd8fb67a65aae29e07613f5e4dfe91953652e"
 
   url "https://github.com/benjweaver/blackout/releases/download/v#{version}/Blackout-#{version}.zip"
   name "Blackout"
